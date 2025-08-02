@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/style.css">
+  <title>Document</title>
+</head>
+
+<body>
+  <div class="bg-img"></div>
+  <div class="container">
+    <h1 class="title">Шоста сторінка</h1>
+    <div class="box-page6">
+      <div class="box static">Static</div>
+
+      <div class="box relative">Relative</div>
+
+      <div class="wrapper-for-absolute">
+        <p>Влітку річки та озера дарують
+          прохолоду, а зелені дерева захищають від палючого сонця.Влітку річки та озера дарують
+          прохолоду, а зелені дерева захищають від палючого сонця.</p>
+        <div class="box absolute">Absolute</div>
+      </div>
+
+      <div class="box fixed">Fixed</div>
+
+      <div class="wrapper-for-sticky">
+        <div class="box sticky sticky-1">Sticky</div>
+        <div class="box sticky sticky-2">Sticky</div>
+        <div class="box sticky sticky-3">Sticky</div>
+        <div class="box sticky sticky-4">Sticky</div>
+      </div>
+    </div>
+    <p class="results">Опис експерименту: В цій роботі експериментувала з властивістю position. Перший елемент Static,
+      має position: static. Ця властивість йде за замовчуванням, елемент знаходиться на своєму звичайному місці.</p>
+    <p class="results">Другий елемент Relative, має position:relative. Ця властивість показує, що елемент знаходиться на
+      своєму звичайному місці, але його можна рухати за допомогою top,bottom, left,right.</p>
+    <p class="results"> div class="wrapper-for-absolute" має position:relative, це потрібно для того, щоб його дочірній
+      елемент Absolute міг позиціонуватися відносно цього батьківського контейнера, а не відносно вікна
+      перегляду.Елемент Absolute має position: absolute.Він позиціонується відносно контейнеру wrapper-for-absolute,
+      його можна рухати за допомогою top,bottom, left,right. Але інші елементи в контейнері ігнорують цей елемент з
+      position: absolute, розташовуються так, ніби цього елемента не існує в контейнері. </p>
+    <p class="results">Елемент Fixed, має position: fixed. Ця властивість показує, що елемент знаходиться завжди на
+      одному місці, навіть при прокрутці екрану, тому що він позиціонується відносно вікна перегляду, його можна рухати
+      за допомогою top,bottom, left,right. А також йому можна задавати z-index, щоб накладати цей елемент поверх іншого
+      або навпаки класти його в найнижчий слой. </p>
+    <p class="results"> div class="wrapper-for-sticky" має overflow: scroll, це потрібно для того, щоб його дочірній
+      елемент Sticky міг приліпати до батьківського контейнера, для цього батьківський контейнер і повинен мати
+      overflow: scroll або auto .Елемент Sticky має position: sticky; і top: 0. Спочатку він поводиться звичайно, а при
+      прокрутці він доходить до заданого краю top: 0 і прилипає до нього.
+    <p class="results">Різниця між fixed і sticky. Рosition: fixed — це фіксація елемента відносно вікна браузера. Він
+      завжди залишається на одному місці під час прокрутки сторінки.Він ніколи не позиціонується відносно батьківських
+      елементів, лише відносно вікна браузера.
+      position: sticky — це прилипання елемента до краю батьківського контейнера: коли досягає
+      заданої позиції, ( в даному випадку top: 0) прилипає, але лише в межах свого батьківського блоку.</p>
+  </div>
+</body>
+
+</html>
