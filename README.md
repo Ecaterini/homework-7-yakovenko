@@ -18,4 +18,4 @@
 
 ## 🔗 Посилання
 
-()
+(https://ecaterini.github.io/homework-7-yakovenko/)
